@@ -1,811 +1,141 @@
-{
-"Precision Measurement": {
-"Week 9": {
-"Lesson 1": [
-{
-"qE": "Granite surface plates are manufactured from natural stone like granite, having a lower coefficient of thermal expansion than cast iron and virtually zero secular aging change.",
-"qK": "석정반은 화강암과 같은 자연석으로 제작되어 주철정반에 비해 온도변화에 따른 열팽창계수가 작고 경년변화가 거의 없다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Granite is naturally seasoned over geological epochs (zero secular change) and has a lower coefficient of thermal expansion than cast iron.",
-"eK": "석정반은 지질학적 세월 동안 자연 시즈닝되어 경년변화가 없고, 주철에 비해 열팽창계수가 작아 정밀도가 안정적입니다."
-},
-{
-"qE": "Cast iron surface plates are manufactured by machining and finishing raw castings made from gray cast iron or alloy cast iron.",
-"qK": "주철정반은 주철 혹은 특수 주철로 주조한 것을 가공하여 다듬질한 것이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Cast iron surface plates are cast from gray or alloy cast iron, thermally seasoned, and finished by precision machining and hand scraping.",
-"eK": "주철정반은 회주철이나 합금주철로 주조 후 내부응력을 제거하는 시즈닝을 거쳐 정밀 가공 및 스크래핑으로 제작합니다."
-},
-{
-"qE": "The gauge block is the fundamental standard for length measurement, having the highest precision and serving as the primary standard used as a length reference in factories.",
-"qK": "게이지블록은 길이 측정의 기본이 되며, 가장 정도가 높고 표준이 되는 것으로, 공장 등에서 길이의 기준으로 사용된다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Gauge blocks (end standards) are the highest-precision practical length standards used in factories and metrology labs to calibrate measuring instruments.",
-"eK": "게이지블록(단도기)은 공장 및 측정실에서 길이 측정기의 교정과 기준 치수 설정에 사용되는 가장 정밀도가 높은 길이 표준기입니다."
-},
-{
-"qE": "The disadvantages of cast iron surface plates include sensitivity to temperature changes, susceptibility to corrosion, and raised surface burrs affecting flatness when impacted.",
-"qK": "주철정반의 단점은 온도변화에 민감, 부식되기 쉬움, 요철 발생 시 평면도에 영향을 줌이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Cast iron surface plates are vulnerable to thermal expansion, rust easily without protective oil, and mechanical impacts cause raised plastic burrs (요철) that compromise reference flatness.",
-"eK": "주철정반은 온도변화에 민감하여 열변형이 일어나고 녹슬기 쉬우며, 공구 충격 시 소성변형으로 요철(버)이 발생하여 전체 평면도를 손상시킵니다."
+      "eE": "Stylus calibration is mandatory before measurement to compute the exact effective tip ball diameter and 3D offset vectors, ensuring accurate tip radius compensation.",
+      "eK": "스타일러스의 정확한 중심 위치, 유효 반경 및 3차원 오프셋을 산출하여 반경보상을 수행하기 위해 측정 전 보정은 필수적입니다."
+    }
+  ],
+  "Maia's Pick": [
+    {
+      "qE": "What is the core purpose of extracting geometric elements in 3D coordinate metrology?",
+      "qK": "3차원 좌표측정에서 측정점으로 기하요소를 검출하는 본질적인 목적은 무엇인가?",
+      "o": [
+        "To visually inspect surface texture and appearance (표면 질감 및 외관을 육안으로 검사하기 위함)",
+        "To determine dimensions and verify spatial position (치수를 측정하고 좌표계 상 위치를 확인하기 위함)",
+        "To verify external aesthetic shape only (단순 외관 형상만 확인하기 위함)",
+        "To detect material tensile strength (재료의 인장강도를 검출하기 위함)"
+      ],
+      "a": 1,
+      "eE": "The true purpose of 3D coordinate measurement is to calculate feature dimensions and verify Spatial Position (위치) relative to datums, not merely to inspect external visual shape (형상 확인).",
+      "eK": "3차원 측정의 핵심 목적은 기하요소를 검출하여 치수를 산출하고 기준 좌표계 상에서의 '위치(Spatial Position)'를 확인하는 것이며, 단순한 외관 형상 확인이 아닙니다."
+    },
+    {
+      "qE": "What is the theoretical minimum number of probed points required to uniquely define a Circle?",
+      "qK": "기하학적으로 원(Circle)을 유일하게 정의하기 위해 필요한 최소 측정점 수는?",
+      "o": [
+        "2 points (2점)",
+        "3 non-collinear points (동일 직선상에 있지 않은 3점)",
+        "4 points (4점)",
+        "5 points (5점)"
+      ],
+      "a": 1,
+      "eE": "An infinite number of circles can pass through 2 points; uniquely defining a circle's center and radius requires a minimum of 3 non-collinear circumferential points.",
+      "eK": "2점만으로는 무수히 많은 원이 통과하므로 중심 좌표와 반경을 유일하게 결정하려면 동일 직선상에 있지 않은 최소 3점이 필요합니다."
+    },
+    {
+      "qE": "Unlike lines, planes, and cylinders, what unique geometric property applies to a Sphere?",
+      "qK": "직선, 평면, 원통과 달리 기하요소 '구(Sphere)'만이 가지는 고유한 벡터 특성은?",
+      "o": [
+        "It requires at least 6 probing points (최소 6개 이상의 측정점이 필요함)",
+        "It has no spatial orientation or direction vector (공간상의 방향성·방향 벡터가 없음)",
+        "It cannot be fitted using Gaussian least squares (가우스 최소자승법으로 연산할 수 없음)",
+        "Its surface normal vector is fixed along the Z-axis (표면 법선 벡터가 Z축으로 고정되어 있음)"
+      ],
+      "a": 1,
+      "eE": "A sphere is completely defined by its 3D center coordinates and diameter/radius alone; unlike axes or planes, it possesses no spatial orientation or direction vector (방향 벡터 없음).",
+      "eK": "구는 3차원 중심 좌표와 반경(지름)만으로 완전히 정의되므로 직선·평면·원통과 달리 공간상의 방향성(방향 벡터)을 가지지 않습니다."
+    },
+    {
+      "qE": "To extract a 3D Cylinder using its minimum 5 points, how must the probed points be distributed?",
+      "qK": "최소 5개의 측정점으로 3차원 원통(Cylinder)을 검출할 때, 측정점은 어떻게 배치해야 하는가?",
+      "o": [
+        "All 5 points along a single circular perimeter (단일 원주 상에 5점 모두 배치)",
+        "All 5 points in a straight axial line (축 방향 일직선상에 5점 모두 배치)",
+        "Across ≥ 2 circular cross-sections at different heights (높이가 다른 2개 이상의 원형 단면에 분산 배치)",
+        "Exactly 1 point at the top and 4 at the bottom (상단에 정확히 1점, 하단에 4점 배치)"
+      ],
+      "a": 2,
+      "eE": "Probing all points on a single cross-section defines only a 2D circle; determining a 3D cylinder's axis vector and diameter requires points distributed across at least 2 different heights (≥ 2 cross-sections).",
+      "eK": "한 평면에만 측정하면 2차원 원만 정의되므로, 3차원 원통의 중심축 방향과 지름을 계산하려면 높이가 다른 2개 이상의 단면에 측정점을 분산 배치해야 합니다."
+    },
+    {
+      "qE": "To calculate a Sphere using its minimum 4 points, how must the points be probed?",
+      "qK": "최소 4개의 측정점으로 구(Sphere)를 계산할 때, 올바른 측정점 분산 방법은?",
+      "o": [
+        "All 4 points around the equator circle (적도 원주 상에만 4점 모두 측정)",
+        "Distributed across the pole and the equator / non-coplanar (극점과 적도에 입체적으로 분산 측정)",
+        "4 points clustered tightly at the top pole (상단 극점 부근에 4점을 좁게 밀집 측정)",
+        "Along a straight vertical line (수직 일직선상으로 측정)"
+      ],
+      "a": 1,
+      "eE": "Four coplanar points around the equator define an infinite family of spheres; points must be non-coplanar—distributed across the pole (apex) and equator—to uniquely solve center and radius.",
+      "eK": "적도(단일 평면) 위에만 4점을 측정하면 무수히 많은 구가 생성되므로, 반드시 극점(정점)과 적도에 걸쳐 동일 평면이 아닌 위치에 입체적으로 분산 측정해야 합니다."
+    },
+    {
+      "qE": "Under engineering drawing standards (KS B ISO 1101 / ISO 5459), how are Datums strictly designated?",
+      "qK": "기계제도 규격(KS B ISO 1101)에서 설계 도면의 데이텀(Datum)은 어떻게 표기하도록 규정되어 있는가?",
+      "o": [
+        "Lowercase English letters: a, b, c (영문 소문자: a, b, c)",
+        "Uppercase English letters: A, B, C inside rectangular frames (사각 틀 안의 영문 대문자: A, B, C)",
+        "Greek letters: α, β, γ (그리스 문자: α, β, γ)",
+        "Roman numerals: I, II, III (로마 숫자: I, II, III)"
+      ],
+      "a": 1,
+      "eE": "Engineering drawing standards strictly require Uppercase English letters (영문 대문자: A, B, C) enclosed in rectangular datum feature frames to prevent symbol ambiguity.",
+      "eK": "기계제도 규격에서 데이텀 기호는 문자 혼동을 방지하기 위해 반드시 사각 틀 안의 '영문 대문자(A, B, C)'로 표기합니다."
+    },
+    {
+      "qE": "What is the mandatory 3-step sequence (3-2-1 rule) when establishing a Workpiece Coordinate System (WCS)?",
+      "qK": "3차원측정기에서 측정물 좌표계(WCS)를 설정하는 필수 3단계(3-2-1 법칙) 순서는?",
+      "o": [
+        "Origin Setting → Axis Alignment → Surface Alignment (원점설정 → 축보정 → 면보정)",
+        "Surface Alignment → Axis Alignment → Origin Setting (면보정 → 축보정 → 원점설정)",
+        "Axis Alignment → Surface Alignment → Origin Setting (축보정 → 면보정 → 원점설정)",
+        "Origin Setting → Surface Alignment → Axis Alignment (원점설정 → 면보정 → 축보정)"
+      ],
+      "a": 1,
+      "eE": "The strict 3-2-1 datum hierarchy is: 1) Surface Alignment / Spatial Alignment (면보정, primary plane: 3 DOFs) → 2) Axis Alignment (축보정, secondary line: 2 DOFs) → 3) Origin Setting (원점설정, tertiary point: 1 DOF).",
+      "eK": "측정물 좌표계 설정은 반드시 1) 면보정(공간정렬·1차 데이텀 평면) → 2) 축보정(평면회전·2차 데이텀 직선) → 3) 원점설정(3차 데이텀 점)의 순서로 수행합니다."
+    },
+    {
+      "qE": "In Step 1 (Surface Alignment / Primary Datum Plane), probing the primary plane constrains how many Degrees of Freedom (DOFs)?",
+      "qK": "측정물 좌표계 설정 1단계인 면보정(1차 데이텀 평면)을 통해 구속되는 자유도(DOF)는 총 몇 개인가?",
+      "o": [
+        "1 translation only (병진 자유도 1개만 구속)",
+        "2 rotations only (회전 자유도 2개만 구속)",
+        "3 DOFs: 1 translation (Tz) + 2 rotational tilts (Rx, Ry) (자유도 3개: 수직 병진 1개 + 기울기 회전 2개)",
+        "All 6 DOFs simultaneously (6개 자유도 전체 동시 구속)"
+      ],
+      "a": 2,
+      "eE": "Probing ≥ 3 points on the primary datum plane establishes the reference plane and normal axis, eliminating 3 DOFs: 1 vertical translation (Tz) and 2 rotational tilts (Rx, Ry).",
+      "eK": "1차 데이텀 평면(최소 3점)을 설정하면 기준 평면과 법선축이 결정되어 수직 이동(Tz) 1개와 기울기 회전(Rx, Ry) 2개, 총 3개의 자유도가 구속됩니다."
+    },
+    {
+      "qE": "When probing a workpiece on a CMM, which component actually senses and detects the contact trigger?",
+      "qK": "3차원측정기로 측정물을 프로빙할 때, 접촉 변위를 실제로 감지하여 신호를 발생시키는 부분은 어디인가?",
+      "o": [
+        "The ruby stylus ball itself (루비 스타일러스 볼 자체)",
+        "The internal sensor mechanism located above inside the probe body (프로브 본체 위쪽 내부의 센서)",
+        "The granite machine table (석정반 테이블)",
+        "The joystick button (조이스틱 버튼)"
+      ],
+      "a": 1,
+      "eE": "The ruby stylus ball only makes physical contact with the workpiece; the deflection is actually detected by the internal sensing assembly located above inside the probe head (위쪽의 센서).",
+      "eK": "스타일러스 볼은 공작물 표면에 물리적으로 접촉하는 역할만 하며, 실제 접촉에 의한 미세 변위를 감지하는 부분은 '위쪽 프로브 본체 내부의 센서'입니다."
+    },
+    {
+      "qE": "During stylus calibration on a master sphere of certified radius R₂, the probe center traces a sphere of radius R₁. What is the effective stylus radius (R_stylus)?",
+      "qK": "교정된 반경 R₂인 기준구(Master Sphere)를 프로빙하여 얻은 스타일러스 중심 궤적 반경이 R₁일 때, 스타일러스 유효반경(R_stylus) 계산식은?",
+      "o": [
+        "R_stylus = R₁ + R₂",
+        "R_stylus = R₁ - R₂",
+        "R_stylus = (R₁ + R₂) / 2",
+        "R_stylus = √(R₁ · R₂)"
+      ],
+      "a": 1,
+      "eE": "Because the stylus center orbits outside the master sphere at distance R₁ = R₂ + R_stylus, subtracting the certified master sphere radius yields R_stylus = R₁ - R₂.",
+      "eK": "스타일러스 볼 중심이 기준구 표면을 따라 그리는 궤적 반경은 R₁ = R₂ + R_stylus이므로, 스타일러스 유효반경은 R_stylus = R₁ - R₂로 산출됩니다."
+    }
+  ]
 }
-],
-"Lesson 2": [
-{
-"qE": "The measuring instrument that is widely used in production fields and has a measuring precision of 0.02 mm is the micrometer.",
-"qK": "생산 현장에서 많이 사용되고 측정 정밀도는 0.02 mm인 특징을 가지는 측정기는 마이크로미터이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The standard workshop tool with 0.02 mm resolution used for roughing and semi-finishing is the Vernier Caliper (버니어캘리퍼스). Standard micrometers have a resolution of 0.01 mm.",
-"eK": "현장에서 황삭 및 중삭용으로 널리 쓰이는 0.02 mm 정밀도의 측정기는 버니어캘리퍼스입니다. 마이크로미터의 표준 최소눈금은 0.01 mm입니다."
-},
-{
-"qE": "Types of vernier calipers include M-type, CM-type, dial-type, and digimatic-type calipers.",
-"qK": "버니어캘리퍼스의 종류는 M형, CM형, 다이얼형, 디지메틱형 등이 있다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Standard structural types of vernier calipers include standard M-type, heavy-duty CM-type, fine-adjustment type, dial-type, and digital (digimatic) type.",
-"eK": "버니어캘리퍼스의 주요 종류에는 일반 M형, 대형 공작물용 CM형, 미세조정형, 다이얼형, 디지메틱(디지털)형이 있습니다."
-}
-],
-"Lesson 3": [
-{
-"qE": "When checking the vernier caliper scale, the 0 graduation of the main scale and the 0 graduation of the vernier scale must align with each other.",
-"qK": "버니어캘리퍼스 눈금 확인에서 어미자의 0의 눈금과 아들자의 0의 눈금이 일치하도록 한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Before measuring, the main scale zero mark and vernier scale zero mark must align collinearly to guarantee zero-point accuracy.",
-"eK": "측정 전 어미자 0점과 아들자 0점이 일치하는지 확인하여 영점오차를 방지해야 합니다."
-},
-{
-"qE": "When checking the clearance of the outside jaws, if no light leaks between the two jaws, the gap is judged to be 3 μm or less.",
-"qK": "외측용 턱의 틈새 확인 시 두 턱 사이에 빛이 새어나오지 않으면 틈새가 3 ㎛ 이하로 판단한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Under optical inspection against a light source, the human eye cannot discern light through gaps ≤ 3 μm; absence of visible light confirms acceptable jaw parallel flatness.",
-"eK": "빛에 비추었을 때 빛이 새어나오지 않는 광학적 차단 한계는 약 3 ㎛ 이하이며, 이 경우 외측 턱의 틈새가 양호하다고 판정합니다."
-},
-{
-"qE": "When measuring an angled groove with a vernier caliper, since it measures diameter, it should be measured at the maximum point.",
-"qK": "각진 홈을 측정할 때는 지름을 측정하는 것이므로 최대점에서 측정한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "Measuring an angled groove or slot is a distance measurement requiring the Minimum Point (최소점). Maximum point sweeping is used for round hole diameters.",
-"eK": "각진 홈은 평행면 사이의 '거리'를 측정하는 것이므로 수직인 '최소점'을 읽어야 합니다. 원형 구멍의 '지름'을 측정할 때 최대점을 측정합니다."
-}
-],
-"Maia's Pick": [
-{
-"qE": "Which is a major advantage of a granite surface plate over a cast iron surface plate?",
-"qK": "주철정반과 비교했을 때 석정반이 가지는 주요 장점은 무엇인가?",
-"o": [
-"Higher thermal expansion (더 높은 열팽창률)",
-"Zero secular aging & chips with no raised burrs (경년변화 없음 및 상처 시 돌기·요철 없음)",
-"Magnetic attraction for workpieces (공작물에 대한 자성 흡착)",
-"Easy re-scraping on site (현장에서 간편한 재스크래핑 가능)"
-],
-"a": 1,
-"eE": "Granite is naturally seasoned (virtually zero secular aging) and chips cleanly upon impact without raising plastic burrs (요철), preserving reference flatness.",
-"eK": "석정반은 자연 상태에서 이미 시즈닝되어 경년변화가 거의 없으며, 상처가 나더라도 금속처럼 돌기(요철)가 생기지 않아 평면도를 유지합니다."
-},
-{
-"qE": "Why must large precision surface plates be supported at 3 points?",
-"qK": "대형 정밀정반을 반드시 3점 지지(3-Point Support)해야 하는 이유는 무엇인가?",
-"o": [
-"To increase thermal conduction (열전도율 향상)",
-"To prevent rocking and minimize self-weight sag (흔들림 방지 및 자중에 의한 처짐 최소화)",
-"To satisfy Abbe's principle (아베의 원리 만족)",
-"To create a concave datum (오목한 기준면 형성)"
-],
-"a": 1,
-"eE": "Geometrically, 3 points uniquely define a single plane, eliminating rocking instability while supporting at optimal Airy/Bessel points minimizes self-weight bending deflection.",
-"eK": "기하학적으로 3점은 유일한 평면을 결정하므로 흔들림(덜걱거림)을 방지하고, 최적 지지점에 배치하여 자중에 의한 휨 처짐을 최소화할 수 있습니다."
-},
-{
-"qE": "Under KS B 5254 (Precision Surface Plates), what are the official precision grades and edge border exclusion zone?",
-"qK": "KS B 5254 정밀정반 규격에서 규정하는 정밀도 등급과 주변 부분의 제외나비 범위는?",
-"o": [
-"Grades 1, 2, 3 / exclude outer 50 mm (1·2·3급 / 주변 50 mm 제외)",
-"Grades 00, 0, 1 / exclude outer 1 mm (00·0·1급 / 주변 1 mm 제외)",
-"Grades 0, 1, 2 / exclude outer 2–20 mm (0·1·2급 / 주변 2~20 mm 제외)",
-"Only Grade 0 / no exclusion zone (0급 단일 / 제외 구역 없음)"
-],
-"a": 2,
-"eE": "KS B 5254 classifies precision surface plates into Grade 0 (standards lab), Grade 1 (inspection room), and Grade 2 (workshop), with a peripheral edge exclusion width of 2 to 20 mm depending on nominal size.",
-"eK": "정밀정반 규격(KS B 5254)은 용도에 따라 0급(표준실), 1급(검사실), 2급(공작실)으로 구분되며, 호칭치수에 따라 가장자리 2~20 mm를 평면도 평가에서 제외합니다."
-},
-{
-"qE": "If the main scale graduation pitch is 1.0 mm and 49 mm on the main scale is divided into 50 vernier divisions, what is the caliper's resolution?",
-"qK": "어미자 눈금 간격이 1.0 mm이고 어미자 49 mm를 아들자 50등분으로 나눈 버니어캘리퍼스의 최소눈금은?",
-"o": [
-"0.10 mm",
-"0.05 mm",
-"0.02 mm",
-"0.01 mm"
-],
-"a": 2,
-"eE": "Resolution = Main Scale Pitch (1.0 mm) ÷ Vernier Divisions (50) = 0.02 mm (each vernier division is 49/50 = 0.98 mm, giving a 0.02 mm differential).",
-"eK": "최소눈금 = 어미자 1눈금(1.0 mm) ÷ 아들자 등분 수(50) = 0.02 mm입니다. (아들자 1눈금은 0.98 mm로 어미자와 0.02 mm 차이)"
-},
-{
-"qE": "The main scale reads past 42 mm, and the 18th vernier line aligns with a main scale line (resolution: 0.02 mm). What is the measured reading?",
-"qK": "어미자 눈금이 42 mm를 지났고, 최소눈금이 0.02 mm인 아들자의 18번째 눈금이 어미자와 일치했다면 측정값은?",
-"o": [
-"42.18 mm",
-"42.36 mm",
-"42.09 mm",
-"43.36 mm"
-],
-"a": 1,
-"eE": "Total Reading = Main Scale + (Aligned Vernier Line × Resolution) = 42.00 + (18 × 0.02) = 42.36 mm.",
-"eK": "측정값 = 어미자 눈금 + (일치한 아들자 눈금 × 최소눈금) = 42.00 + (18 × 0.02) = 42.36 mm입니다."
-},
-{
-"qE": "What is a distinctive structural feature of the heavy-duty CM-type vernier caliper?",
-"qK": "대형 공작물 측정에 쓰이는 CM형 버니어캘리퍼스의 고유한 구조적 특징은?",
-"o": [
-"Has an integrated dial gauge (다이얼게이지 일체형 구조)",
-"Has upper nibs and a depth bar (상부 내측 턱과 깊이바 보유)",
-"No upper nibs; add jaw thickness for inside bore readings (상부 내측 턱 없음 / 내경 측정 시 턱 두께 가산)",
-"Max capacity is strictly 150 mm (최대 측정범위 150 mm 고정)"
-],
-"a": 2,
-"eE": "CM-type calipers omit the upper inside nibs and depth bar; internal measurements use the rounded outside faces of the lower jaws, requiring the stamped jaw thickness to be added to the scale reading.",
-"eK": "CM형은 상부 내측용 턱과 깊이바가 없으며, 하부 턱의 외측 원호면으로 내경을 측정한 뒤 턱에 각인된 두께 값을 더해 실제 내경을 구합니다."
-},
-{
-"qE": "Because a vernier caliper violates Abbe's principle (tilt error ε = hθ), where should workpieces be gripped?",
-"qK": "버니어캘리퍼스는 아베의 원리를 만족하지 못하므로(기울기 오차 ε = hθ), 공작물은 측정 턱의 어느 부위로 물려 측정해야 하는가?",
-"o": [
-"At the very tip of the jaws (측정 턱의 맨 끝부분)",
-"Deep near the jaw root (턱의 안쪽 깊은 부분)",
-"Tilted at 45° (45°로 기울인 상태)",
-"Anywhere along the jaw (턱의 어느 위치든 무관)"
-],
-"a": 1,
-"eE": "Gripping the workpiece deep near the jaw root minimizes the offset distance h from the main scale beam, directly reducing Abbe tilt error (ε = hθ).",
-"eK": "공작물을 턱의 안쪽(본체 가까운 쪽)에 깊이 물려 측정해야 어미자 축과의 오프셋 거리 h가 최소화되어 아베 오차(ε = hθ)를 줄일 수 있습니다."
-},
-{
-"qE": "When closing the outside measuring jaws of a vernier caliper and holding them up to a light source, no visible light leakage indicates a jaw gap of:",
-"qK": "버니어캘리퍼스의 외측 측정 턱을 밀착시켜 빛에 비추었을 때 빛이 새어나오지 않으면 턱 사이의 틈새는 어느 정도로 판단하는가?",
-"o": [
-"≤ 3 μm",
-"≤ 0.02 mm",
-"Exactly 0.00 mm (정확히 0.00 mm)",
-"≥ 10 μm"
-],
-"a": 0,
-"eE": "The human eye's optical extinction threshold blocks visible light through parallel gaps of approximately 3 μm (0.003 mm) or less.",
-"eK": "사람의 육안으로 빛의 투과가 차단되어 보이지 않게 되는 광학적 간극 한계는 약 3 μm(0.003 mm) 이하입니다."
-},
-{
-"qE": "When rocking the caliper jaws, what are the correct reading rules for round bores versus angled grooves?",
-"qK": "버니어캘리퍼스로 원형 구멍(내경)과 각진 홈(폭)을 측정할 때 조를 흔들어 읽어야 하는 올바른 기준점은?",
-"o": [
-"Bore = MIN, Groove = MAX (원형 구멍 = 최소점, 각진 홈 = 최대점)",
-"Bore = MAX, Groove = MIN (원형 구멍 = 최대점, 각진 홈 = 최소점)",
-"Both = MAX (둘 다 최대점)",
-"Both = MIN (둘 다 최소점)"
-],
-"a": 1,
-"eE": "Round internal bores measure true diameter across the circle center → read the MAX point (최대점). Angled grooves measure perpendicular distance between parallel walls → read the MIN point (최소점).",
-"eK": "원형 구멍은 원의 중심을 지나는 지름을 구하므로 최대점(MAX)을 읽고, 각진 홈은 평행면 사이의 수직 거리를 구하므로 최소점(MIN)을 읽어야 합니다."
-},
-{
-"qE": "When computing the unbiased sample standard deviation (s) from n repeated measurement trials, what is the denominator inside the square root?",
-"qK": "n회의 반복 측정 데이터로부터 불편 표본표준편차(s)를 계산할 때, 제곱근(√) 안의 분모에 들어가는 값은?",
-"o": [
-"n",
-"n - 1",
-"n + 1",
-"2n"
-],
-"a": 1,
-"eE": "Under KS Q 5002 (Statistical Interpretation of Data), the sample standard deviation divides the sum of squared deviations by degrees of freedom (n - 1) to remain statistically unbiased.",
-"eK": "데이터의 통계적 기술 규격(KS Q 5002)에 따라 표본표준편차(s)는 편차 제곱합을 자유도(n - 1)로 나누어 불편추정량으로 산출합니다."
-}
-]
-},
-"Week 10": {
-"Lesson 1": [
-{
-"qE": "When the pitch of the micrometer screw is 0.5 mm and the circumference of the thimble is divided into 50 equal parts, the measuring precision of the micrometer is 0.01 mm.",
-"qK": "마이크로미터 나사의 피치가 0.5 mm이고, 심블의 원주를 50등분한 경우 마이크로미터의 측정 정밀도는 0.01 mm이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Resolution = Lead Screw Pitch (0.5 mm) / Thimble Divisions (50) = 0.01 mm.",
-"eK": "마이크로미터 최소눈금 = 나사 피치(0.5 mm) / 심블 눈금수(50) = 0.01 mm입니다."
-},
-{
-"qE": "In the case of a standard micrometer, the pitch of the screw is 0.1 mm.",
-"qK": "표준 마이크로미터의 경우 나사의 피치는 0.1 mm이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The spindle lead screw pitch of a standard metric micrometer is exactly 0.5 mm, not 0.1 mm.",
-"eK": "표준 마이크로미터 스핀들의 나사 피치는 0.1 mm가 아니라 0.5 mm입니다."
-},
-{
-"qE": "The outside micrometer does not satisfy Abbe's principle.",
-"qK": "외측 마이크로미터는 아베의 원리를 만족하지 않는다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The outside micrometer strictly satisfies Abbe's principle because the reference screw scale and measuring axis are collinear along the same straight line.",
-"eK": "외측 마이크로미터는 측정축과 나사 눈금축이 일직선상에 위치하므로 아베의 원리를 완벽하게 만족합니다."
-},
-{
-"qE": "The ratchet stop of a micrometer is a constant-pressure device for maintaining a constant measuring force at all times.",
-"qK": "마이크로미터의 래칫 스톱(Ratchet Stop)은 항상 일정한 측정력을 유지하기 위한 정압장치이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "The ratchet stop incorporates a spring clutch maintaining uniform contact force (5 to 10 N / 0.5 to 1 kgf) to prevent elastic deformation.",
-"eK": "래칫 스톱은 측정력을 항상 5~10 N으로 일정하게 유지시켜 탄성변형 오차를 방지하는 정압장치입니다."
-},
-{
-"qE": "As a precaution when using a micrometer, measurement is conducted after zero-point adjustment is completed.",
-"qK": "마이크로미터의 사용 주의사항으로 영점 조정이 완료한 후 측정을 실시한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Verifying and adjusting the zero-point datum is mandatory prior to taking workpiece measurements.",
-"eK": "영점 오차를 방지하기 위해 반드시 영점 확인 및 조정을 완료한 후 측정을 수행해야 합니다."
-}
-],
-"Lesson 2": [
-{
-"qE": "A micrometer with a measuring range of 25–50 mm is zeroed by directly contacting its measuring faces together.",
-"qK": "측정범위가 25~50 mm인 마이크로미터는 측정면을 직접 맞대어 영점을 맞춘다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "Micrometers with capacity ≥ 25 mm cannot close to zero; a certified Setting Standard Bar (기준봉/설정봉) or gauge block must be inserted between faces.",
-"eK": "측정범위가 25 mm 이상인 마이크로미터는 측정면이 직접 닿지 않으므로 기준봉(설정봉)을 양 측정면 사이에 끼우고 영점을 맞춰야 합니다."
-},
-{
-"qE": "In micrometer zero confirmation, rotate the ratchet stop to bring the anvil and spindle into contact with the reference setting bar and stop.",
-"qK": "마이크로미터 0점 확인에서 래칫 스톱을 회전시키면서 앤빌과 스핀들을 기준봉에 접촉시켜서 정지시킨다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Contact against the setting bar must always be established using the ratchet stop (rotating 1.5 to 2 clicks) to apply standardized measuring force.",
-"eK": "기준봉 접촉 시 래칫 스톱을 회전시켜 정압 상태에서 정지시켜야 정확한 영점 확인이 이루어집니다."
-},
-{
-"qE": "When the zero-point difference is 0.01 mm or less, rotate the sleeve with a wrench to align it with the datum line.",
-"qK": "영점의 차이가 0.01 mm 이하일 때는 렌치로 슬리브를 돌려 기선에 일치시킨다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Small zero discrepancies (within ±0.01 mm) are corrected by inserting the C-spanner wrench into the hole on the stationary sleeve and rotating the sleeve.",
-"eK": "영점 차이가 0.01 mm 이하(심블 1눈금 이내)일 때는 키 스패너 렌치로 슬리브를 회전시켜 기선을 심블 0점에 일치시킵니다."
-},
-{
-"qE": "When the zero-point difference exceeds 0.01 mm, loosen the ratchet stop, decouple the thimble to adjust its position, and reassemble.",
-"qK": "영점의 차이가 0.01 mm를 초과할 때는 래칫스톱을 풀고 심블을 분리하여 위치를 조정한 후 재결합한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Large zero errors (> 0.01 mm) require loosening the ratchet stop, disengaging the thimble from the internal taper cone, manually setting thimble 0 to the baseline, and retightening.",
-"eK": "영점 오차가 0.01 mm를 초과할 때는 래칫 스톱을 풀어 심블을 테이퍼 결합부에서 분리한 후 0 위치를 맞추고 다시 결합합니다."
-}
-],
-"Lesson 3": [
-{
-"qE": "A dial gauge is a measuring instrument that mechanically magnifies the linear or arc-shaped motion of a probe and displays it on a circular dial plate.",
-"qK": "다이얼게이지는 측정자의 직선 또는 원호운동을 기계적으로 확대해서 원형 눈금판에 표시하는 측정기이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "A dial gauge converts minute linear spindle displacements into pointer rotation across a circular graduated dial via a rack-and-pinion gear train.",
-"eK": "다이얼게이지는 스핀들의 직선 변위를 랙과 피니언 기어로 확대하여 원형 눈금판의 바늘 회전으로 나타내는 비교측정기입니다."
-},
-{
-"qE": "The back plunger type dial gauge is a generally widely known form in which the movement of the spindle moves parallel to the dial plate.",
-"qK": "백플랜져형 다이얼게이지는 일반적으로 널리 알려진 형태로 스핀들의 운동이 눈금판과 평행으로 움직인다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "Spindle movement parallel to the dial face characterizes the Standard / Normal Type (보통형). The Back Plunger Type features a spindle moving perpendicular (수직) to the dial face.",
-"eK": "스핀들이 눈금판과 평행으로 움직이는 것은 '보통형' 다이얼게이지입니다. 백플랜져형은 스핀들이 눈금판에 '수직'으로 움직입니다."
-},
-{
-"qE": "The hairspring inside the dial gauge is used to eliminate backlash between gears.",
-"qK": "다이얼게이지 내부의 헤어스프링은 기어 사이의 백래시(Backlash)를 없애기 위해 사용된다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "An internal spiral hairspring exerts constant one-directional torque across gear teeth, eliminating lost motion, backlash, and hysteresis.",
-"eK": "헤어스프링은 기어 열에 항상 일정한 방향의 토크를 가하여 기어 맞물림 틈새인 백래시와 히스테리시스를 제거합니다."
-}
-],
-"Maia's Pick": [
-{
-"qE": "A standard metric micrometer has a screw pitch of 0.5 mm and a thimble divided into 50 equal parts. What is its resolution?",
-"qK": "표준 미터식 마이크로미터의 나사 피치가 0.5 mm이고 심블이 50등분되어 있을 때, 최소눈금(분해능)은?",
-"o": [
-"0.1 mm",
-"0.05 mm",
-"0.02 mm",
-"0.01 mm"
-],
-"a": 3,
-"eE": "Resolution = Lead Screw Pitch (0.5 mm) ÷ Thimble Divisions (50) = 0.01 mm.",
-"eK": "최소눈금 = 나사 피치(0.5 mm) ÷ 심블 눈금 수(50) = 0.01 mm입니다."
-},
-{
-"qE": "Why does the outside micrometer strictly satisfy Abbe's Principle?",
-"qK": "외측 마이크로미터가 아베의 원리(Abbe's Principle)를 엄격하게 만족하는 이유는 무엇인가?",
-"o": [
-"The anvil and spindle are carbide-tipped (앤빌과 스핀들 끝단이 초경합금 재질임)",
-"The measuring axis and screw scale lie along the same straight line (측정축과 나사 눈금축이 동일 직선상에 위치함)",
-"The frame has heat insulation plates (프레임에 방열판이 부착되어 있음)",
-"It utilizes a ratchet clutch mechanism (래칫 클러치 기구를 사용함)"
-],
-"a": 1,
-"eE": "Collinear alignment of the measurement axis and reference screw scale (offset h = 0) eliminates first-order Abbe tilt errors.",
-"eK": "측정축과 기준 나사 눈금축이 동일 직선상에 놓여 오프셋 거리 h = 0이 되므로 1차 기울기 오차(아베 오차)가 발생하지 않습니다."
-},
-{
-"qE": "What measurement error occurs if an operator grips the bare steel U-frame instead of the heat insulation plate?",
-"qK": "측정자가 방열판 대신 금속 U형 프레임을 맨손으로 직접 잡고 측정하면 어떤 오차가 발생하는가?",
-"o": [
-"The frame expands outward, causing readings to be smaller than true size (프레임이 바깥으로 팽창하여 실제 치수보다 작게 측정됨)",
-"The frame contracts inward, causing readings to be larger than true size (프레임이 안쪽으로 수축하여 실제 치수보다 크게 측정됨)",
-"The ratchet stop slips prematurely (래칫 스톱이 조기에 미끄러짐)",
-"The spindle threads seize immediately (스핀들 나사산이 즉시 고착됨)"
-],
-"a": 0,
-"eE": "Body heat thermally expands the U-frame outward, widening the gap between the anvil and spindle so the spindle advances further and reads smaller than the workpiece's true size.",
-"eK": "체온에 의한 열팽창으로 U형 프레임이 벌어지면 앤빌과 스핀들 사이 간격이 넓어져 스핀들이 더 많이 전진하게 되므로 실제 치수보다 작게 지시됩니다."
-},
-{
-"qE": "What is the standardized constant measuring force delivered by a micrometer's ratchet stop?",
-"qK": "마이크로미터의 래칫 스톱(정압장치)이 제공하는 표준 일정 측정력 범위는?",
-"o": [
-"0.1–0.5 N",
-"1–2 N",
-"5–10 N",
-"20–30 N"
-],
-"a": 2,
-"eE": "The standard constant measuring force is 5 to 10 N (approx. 0.5 to 1 kgf), applied by rotating the ratchet stop 1.5 to 2 clicks.",
-"eK": "래칫 스톱은 약 1.5~2회 공회전시켜 5~10 N(약 0.5~1 kgf)의 일정한 측정력을 유지하도록 설계되어 있습니다."
-},
-{
-"qE": "Which micrometer measuring range requires a certified Setting Standard Bar for zero-point alignment?",
-"qK": "영점 조정을 위해 반드시 교정된 기준봉(설정봉)을 사용해야 하는 마이크로미터 측정 범위는?",
-"o": [
-"0–25 mm",
-"25–50 mm",
-"0–15 mm",
-"0–50 mm continuous stroke (0~50 mm 연속 스트로크)"
-],
-"a": 1,
-"eE": "Micrometers with a capacity ≥ 25 mm cannot bring their anvil and spindle faces into direct contact, so a certified Setting Standard Bar (기준봉/설정봉) or gauge block is required.",
-"eK": "측정 범위가 25 mm 이상(예: 25~50 mm)인 마이크로미터는 앤빌과 스핀들이 직접 맞닿지 않으므로 기준봉(설정봉)을 끼우고 영점을 맞춥니다."
-},
-{
-"qE": "When the micrometer zero error is ≤ 0.01 mm (within 1 thimble division), how is it corrected?",
-"qK": "마이크로미터의 영점 오차가 0.01 mm 이하(심블 1눈금 이내)일 때의 올바른 조정 방법은?",
-"o": [
-"Loosen the ratchet stop and detach the thimble (래칫 스톱을 풀고 심블을 분리함)",
-"Rotate the sleeve using the C-spanner wrench (키 스패너 렌치로 슬리브를 회전시킴)",
-"Grind the anvil measuring face (앤빌 측정면을 연삭함)",
-"Tighten the spindle lock clamp permanently (스핀들 고정 클램프를 영구히 잠금)"
-],
-"a": 1,
-"eE": "Small zero deviations (≤ 0.01 mm) are corrected by locking the spindle clamp, hooking the C-spanner wrench into the sleeve hole, and rotating the sleeve to align the datum line.",
-"eK": "영점 오차가 0.01 mm 이하인 미세 오차는 스핀들을 고정한 뒤 키 스패너 렌치를 슬리브 구멍에 걸어 슬리브를 미세 회전시켜 기선을 일치시킵니다."
-},
-{
-"qE": "When the micrometer zero error exceeds 0.01 mm, what is the mandatory first step to correct it?",
-"qK": "마이크로미터의 영점 오차가 0.01 mm를 초과할 때 반드시 선행해야 하는 조정 단계는?",
-"o": [
-"File down the spindle face (스핀들 측정면을 줄로 갈아냄)",
-"Rotate the sleeve with excessive force (슬리브를 과도한 힘으로 회전시킴)",
-"Loosen the ratchet stop and decouple the thimble from the internal taper (래칫 스톱을 풀고 심블을 내부 테이퍼에서 분리함)",
-"Submerge the tool in ultrasonic solvent (측정기를 초음파 세척액에 담금)"
-],
-"a": 2,
-"eE": "Large zero errors (> 0.01 mm) require loosening the ratchet stop, disengaging the thimble from the internal taper cone, resetting 0 to the datum line, and retightening.",
-"eK": "영점 오차가 0.01 mm를 초과하는 큰 오차는 래칫 스톱을 풀어 심블을 테이퍼 결합부에서 분리한 후 0점을 기선에 맞춰 재결합해야 합니다."
-},
-{
-"qE": "How does the spindle move relative to the dial face on a Back Plunger Type dial gauge?",
-"qK": "백플랜져형(Back Plunger Type) 다이얼게이지에서 스핀들은 눈금판에 대해 어느 방향으로 움직이는가?",
-"o": [
-"Parallel to the dial face (눈금판과 평행 방향)",
-"Perpendicular to the dial face (눈금판과 수직 방향)",
-"In an orbital circle around the bezel (베젤 주위를 원형 궤도로 회전)",
-"Along a 45° incline (45° 경사 방향)"
-],
-"a": 1,
-"eE": "Standard dial gauges have a spindle moving parallel (평행) to the dial face, whereas Back Plunger types have a rear-mounted spindle moving perpendicular (수직) to the dial face.",
-"eK": "보통형 다이얼게이지는 스핀들이 눈금판과 평행으로 움직이지만, 백플랜져형은 눈금판 뒷면에서 수직 방향으로 움직입니다."
-},
-{
-"qE": "What is the primary engineering function of the spiral hairspring inside a dial gauge?",
-"qK": "다이얼게이지 내부에 장착된 헤어스프링(Hairspring)의 주요 공학적 역할은 무엇인가?",
-"o": [
-"Cushioning impact when the probe drops (측정자 낙하 시 충격 완화)",
-"Eliminating gear train backlash and hysteresis (기어 열의 백래시 및 히스테리시스 제거)",
-"Providing spindle return force only (스핀들 복귀력만 제공)",
-"Magnifying the spindle travel ratio (스핀들 이동 비율 확대)"
-],
-"a": 1,
-"eE": "The spiral hairspring applies constant one-directional torque across the gear train teeth, eliminating lost motion, backlash (백래시), and hysteresis.",
-"eK": "헤어스프링은 기어 열에 항상 한 방향의 일정한 토크를 가해 치차 사이의 유격인 백래시(Backlash)와 히스테리시스 오차를 제거합니다."
-},
-{
-"qE": "Why must the clamping bolt on a dial gauge φ8 mm stem mount never be overtightened?",
-"qK": "다이얼게이지의 φ8 mm 스템(Stem)을 스탠드에 고정할 때 고정나사를 과도하게 조이면 안 되는 이유는?",
-"o": [
-"It shatters the glass dial face (유리 눈금판이 파손됨)",
-"It pinches the guide bush and binds the spindle movement (가이드 부시가 변형되어 스핀들 직선운동이 구속됨)",
-"It demagnetizes the magnetic base (마그네틱 베이스의 자성이 소실됨)",
-"It reverses pointer rotation (지침의 회전 방향이 반전됨)"
-],
-"a": 1,
-"eE": "Overtightening the clamping screw deforms the thin cylindrical stem wall, pinching the internal guide bushing and causing spindle stick-slip binding.",
-"eK": "고정나사를 지나치게 세게 조이면 스템 외벽과 내부 가이드 부시가 압착·변형되어 스핀들의 원활한 직선운동을 방해합니다."
-}
-]
-},
-"Week 11": {
-"Lesson 1": [
-{
-"qE": "Classification of test indicators includes classification by shape into vertical and horizontal types.",
-"qK": "테스트 인디케이터의 분류는 형상에 의한 분류로 세로형과 가로형으로 분류된다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Test indicators are classified by stylus movement direction into vertical type (probe swings front-to-back) and horizontal type (probe swings left-to-right).",
-"eK": "테스트 인디케이터는 측정자 움직임 방향에 따라 세로형(전후방향 운동)과 가로형(좌우방향 운동)으로 분류됩니다."
-},
-{
-"qE": "As a precaution for test indicators, the length of the holding attachment should be made as long as possible.",
-"qK": "테스트 인디케이터 주의사항으로 보조구의 길이는 가능한 한 길게 한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "Auxiliary holding bars must be kept as short as possible to eliminate cantilever bending deflection and vibration instability.",
-"eK": "테스트 인디케이터의 보조구(홀딩 바) 길이는 외팔보 휨 변형과 진동을 방지하기 위해 '가능한 한 짧게' 유지해야 합니다."
-}
-],
-"Lesson 2": [
-{
-"qE": "In height gauge scribing, lines are scribed by adjusting the instrument with the base bottom and scriber measuring face in contact on the surface plate as a reference, and then setting the required dimension.",
-"qK": "높이게이지 선긋기는 정반상에 베이스 밑면과 스크라이버 측정면을 접촉시킨 상태를 기준으로 조정하여 필요 치수를 설정하여 금긋기를 실시한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The height gauge must explicitly be adjusted and calibrated to the Zero Point (0점으로 조정) on the surface plate before raising the slider to scribe layout dimensions.",
-"eK": "단순히 접촉 상태를 기준으로 삼는 것이 아니라, 정반상에서 스크라이버를 정확히 '0점으로 조정한 후' 필요 치수를 설정하여 금긋기를 해야 합니다."
-},
-{
-"qE": "For a dial height gauge, rotate the dial face of the dial test indicator so that the pointer indicates 0.",
-"qK": "다이얼 높이게이지는 다이얼 테스트 인디케이터의 눈금판을 돌려 지침이 0을 지시하도록 위치시킨다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Rotating the indicator bezel aligns the zero mark with the pointer when setting a reference height datum on the surface plate.",
-"eK": "다이얼 높이게이지 세팅 시 정반 접촉 상태에서 눈금판(베젤)을 회전시켜 지침이 0을 가리키도록 맞춥니다."
-}
-],
-"Lesson 3": [
-{
-"qE": "Balls used for internal bore measurement must possess good roundness (sphericity).",
-"qK": "볼(ball)은 진원도가 양호한 것을 사용하도록 한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Precision steel balls must have high roundness/sphericity to ensure that point contact geometry strictly satisfies the Pythagorean mathematical model.",
-"eK": "볼의 형상 오차가 내경 계산값에 직접적인 오차를 유발하므로 진원도가 우수한 정밀 볼을 사용해야 합니다."
-},
-{
-"qE": "Substitute the determined ball diameter (d) and the ball apex height (h) into the derived formula to calculate diameter D (outer diameter).",
-"qK": "구해진 볼의 지름(d)과 볼의 최상단 높이(h) 값을 유도된 수식에 대입하여 직경 D(외경)를 구한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The derived Pythagorean formula D = √(2hd - h²) + d calculates the Internal Bore Diameter (내경), not the outer diameter (외경).",
-"eK": "유도된 공식 D = √(2hd - h²) + d 를 통해 산출되는 직경 D는 외경이 아니라 '내경(Internal Diameter)'입니다."
-}
-]
-},
-"Week 12": {
-"Lesson 1": [
-{
-"qE": "NPL angle gauges consist of 14 hardened steel blocks in the shape of a trapezoidal prism.",
-"qK": "NPL식 각도 게이지는 사다리꼴 기둥모양으로 담금질해 만든 철강제 블록 14개로 구성된다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The British NPL trapezoidal angle gauge block set consists of exactly 12 blocks (covering 0° to 81° in 3 arcsecond steps), not 14.",
-"eK": "영국 NPL식 사다리꼴 각도게이지는 14개가 아니라 정확히 '12개의 블록'으로 구성되어 있습니다."
-},
-{
-"qE": "The graduation spacing of a tubular spirit level is 2 mm.",
-"qK": "기포관 수준기의 눈금 간격은 2 mm이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "The graduation line spacing on the curved glass vial of a standard tubular spirit level is universally standardized at a = 2 mm (KS B 5252).",
-"eK": "기포관 수준기 유리 기포관의 눈금 간격은 표준 규격(KS B 5252)에 의해 정확히 2 mm입니다."
-}
-],
-"Lesson 2": [
-{
-"qE": "Rollers used for angle and taper measurement must have no dimensional difference between the two.",
-"qK": "롤러를 이용한 각도 및 테이퍼 측정 시 롤러는 2개의 치수 차가 없는 것을 사용해야 한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Two matched cylindrical rollers with zero diameter variance are mandatory to eliminate systematic angular tilt errors in sine and tangent calculations.",
-"eK": "기하학적 삼각함수 계산의 정밀도를 위해 직경 치수 차이가 없는 한 쌍의 정밀 롤러를 사용해야 합니다."
-},
-{
-"qE": "This formula (1/x = (M2 - M1) / H) is the formula for calculating the taper angle.",
-"qK": "이 수식(1/x = (M2 - M1) / H)은 테이퍼 각을 구하는 식이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "This formula calculates the Taper Amount / Taper Ratio (테이퍼 량, 1/x). The Taper Angle (α) is calculated via α = 2 tan⁻¹[(M2 - M1) / (2H)].",
-"eK": "수식 (M2 - M1) / H 은 테이퍼 각이 아니라 '테이퍼 량(비율, 1/x)'을 구하는 식입니다. 테이퍼 각은 아크탄젠트 수식을 사용해야 합니다."
-}
-],
-"Lesson 3": [
-{
-"qE": "This formula (sin(α/2) = (D - d) / [2(H - h) - (D - d)]) is the formula for calculating the angle of a V-block.",
-"qK": "수식 sin(α/2) = (D - d) / [2(H - h) - (D - d)] 은 V블록의 각도를 구하는 식이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "This trigonometric sine equation accurately calculates the included angle α of a V-block using small (d) and large (D) rollers and their summit heights (h, H).",
-"eK": "직경이 다른 두 롤러(d, D)와 측정된 정점 높이(h, H)를 이용하여 V홈의 각도 α를 구하는 올바른 수식입니다."
-},
-{
-"qE": "When measuring the outer distance between rollers on an external dovetail, the minimum value of the micrometer should be read.",
-"qK": "외측 더브테일의 치수 측정 시 롤러 바깥쪽 사이의 거리를 측정할 때는 마이크로미터의 최소값을 읽어야 한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "When measuring the outer span across two cylindrical rollers placed on a male dovetail, the micrometer must be rocked to read the Maximum Value (최대값) across the outer cylinder summits.",
-"eK": "외측 더브테일 측정 시 롤러 원통의 바깥쪽 정점(Summit) 거리를 통과해야 하므로 마이크로미터의 '최대값(Maximum)'을 읽어야 합니다."
-}
-]
-},
-"Week 13": {
-"Lesson 1": [
-{
-"qE": "The advantage of coordinate measurement is that the system is complex and requires operational skills.",
-"qK": "좌표측정의 장점은 시스템이 복잡하여 운용기술이 요구된다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "High system complexity and requiring specialized operator skills are classic Disadvantages (단점) of coordinate metrology, not advantages.",
-"eK": "시스템이 복잡하고 전문적인 운용 기술 및 도면 해독 능력이 요구되는 것은 좌표측정의 대표적인 '단점(Disadvantage)'입니다."
-},
-{
-"qE": "Types of 2D measuring instruments include profile projectors, vision measuring machines, etc.",
-"qK": "2차원 측정기 종류로 투영기, 비젼측정기 등이 있다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Profile projectors (투영기) and optical vision measuring machines evaluate planar geometric features across the XY axes, classifying them as 2D instruments.",
-"eK": "투영기(Profile Projector)와 비젼측정기는 평면(XY) 기하요소를 측정하는 대표적인 2차원 측정기입니다."
-}
-],
-"Lesson 2": [
-{
-"qE": "The configuration of a 3D coordinate measuring machine consists of the main body, probe, computer, controller, joystick, and printer.",
-"qK": "3차원측정기 구성은 본체, 프로브, 컴퓨터, 컨트롤러, 조이스틱, 프린터로 구성된다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "A complete industrial CMM system configuration comprises these 6 core functional assemblies.",
-"eK": "3차원측정기의 시스템 구성은 본체, 프로브, 컴퓨터, 컨트롤러, 조이스틱, 프린터의 6대 요소로 이루어집니다."
-},
-{
-"qE": "The main roles of 3D measurement are in-process inspection of mass-produced products and final inspection of finished products.",
-"qK": "3차원측정의 주요역할은 대량생산 제품의 주기적인 공정검사, 완성품에 대한 최종검사이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "CMMs serve two primary manufacturing quality roles: automated periodic in-process inspection and final QA sign-off of finished goods.",
-"eK": "3차원측정기는 대량생산 공정 중 주기적인 품질 관리(공정검사)와 제품 출하 전 최종 합부 판정(완성품 최종검사)에 핵심적인 역할을 합니다."
-}
-],
-"Lesson 3": [
-{
-"qE": "The stylus system consists of a probe and a stylus.",
-"qK": "스타일러스 시스템은 프로브와 스타일러스로 구성된다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "The complete probing system assembly is composed of the sensing probe body and the detachable stylus.",
-"eK": "스타일러스 시스템은 측정 헤드 본체인 프로브(Probe)와 공작물에 접촉하는 스타일러스(Stylus)로 구성됩니다."
-},
-{
-"qE": "A sensor where illumination is cast upon the workpiece and its image enters a digital camera through a lens to be captured as a digital image on an image sensor is an optical vision sensor.",
-"qK": "측정물에 조명이 비쳐지고 그 이미지가 렌즈를 통해 디지털 카메라로 들어가 이미지 센서에서 디지털 화상으로 취하는 센서는 영상센서이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Non-contact optical vision sensors capture digital pixel images of illuminated parts via lenses and digital camera sensors (CCD/CMOS).",
-"eK": "측정물에 조명을 비추고 렌즈를 통해 카메라 이미지 센서로 디지털 화상을 획득하여 측정하는 센서는 영상센서(비젼센서)입니다."
-}
-]
-},
-"Week 14": {
-"Lesson 1": [
-{
-"qE": "The definition of a circle is possible with 3 points (impossible with 2 points).",
-"qK": "원의 정의는 3점으로 가능 (2점으로는 불가능).",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "An infinite number of circles can pass through 2 points; exactly 3 non-collinear circumferential points are required to uniquely determine center and radius.",
-"eK": "2점으로는 무수히 많은 원이 통과하므로 원을 기하학적으로 유일하게 정의하려면 원주 상의 최소 3점이 필요합니다."
-},
-{
-"qE": "The purpose of 3D measurement is to detect geometric elements with measuring points to measure dimensions or verify the shape on the coordinate system.",
-"qK": "3차원 측정의 목적은 측정점으로 기하요소를 검출하여 치수를 측정하거나 좌표계 상 형상을 확인하기 위함이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The purpose of 3D measurement is to determine dimensions and verify Spatial Position (좌표계 상 위치 확인), not merely external visual shape appearance.",
-"eK": "3차원 측정의 목적은 기하요소를 검출하여 치수를 측정하고 데이텀 좌표계 상에서의 '위치(Spatial Position)'를 확인하는 것이지 단순 형상 확인이 아닙니다."
-}
-],
-"Lesson 2": [
-{
-"qE": "The workpiece coordinate system setup is the reference for measuring other geometric elements based on the datums presented in the drawing.",
-"qK": "측정물 좌표계 설정은 도면에서 좌표계를 정의하기 위해 제시된 데이텀 기준으로 다른 기하요소들을 측정하는 기준이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "The Workpiece Coordinate System (WCS) provides the reference datum framework specified by the drawing to inspect all subsequent features.",
-"eK": "측정물 좌표계(WCS)는 도면에 지정된 데이텀을 기준으로 공작물의 기하학적 기준을 세워 다른 요소들을 측정하는 기본 틀이 됩니다."
-},
-{
-"qE": "Generally, in design drawings, datums are indicated using lowercase English letters.",
-"qK": "일반적으로 설계 도면에서 데이텀은 영문 소문자로 표시한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "Engineering drawing standards (KS B ISO 1101 / ISO 5459) mandate that datums are strictly indicated using Uppercase English Letters (영문 대문자: A, B, C) inside rectangular frames.",
-"eK": "기계제도 규격(KS B ISO 1101)에서 데이텀은 문자 혼동을 방지하기 위해 반드시 '영문 대문자(Uppercase Letters)'로 표기하도록 규정되어 있습니다."
-}
-],
-"Lesson 3": [
-{
-"qE": "The stylus ball performs the role of contacting the workpiece, and the part that is actually sensed/detected is the stylus ball.",
-"qK": "스타일러스 볼은 측정물에 접촉을 하는 역할을 수행하며 실제로 감지되는 부분은 스타일러스 볼이다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 1,
-"eE": "The ruby ball makes physical contact with the workpiece, but the component that actually senses contact deflection is the internal sensor assembly located above inside the probe body.",
-"eK": "스타일러스 볼은 공작물에 직접 접촉하는 역할을 하며, 접촉 시 변위를 감지하여 회로를 차단하는 부분은 스타일러스 볼이 아닌 '위쪽의 센서'입니다."
-},
-{
-"qE": "The stylus must definitely be calibrated before measurement.",
-"qK": "측정 전에 반드시 스타일러스를 보정해야 한다.",
-"o": [
-"True (참)",
-"False (거짓)"
-],
-"a": 0,
-"eE": "Stylus calibration is mandatory before measurement to compute the exact effective tip ball diameter and 3D offset vectors, ensuring accurate tip radius compensation.",
-"eK": "스타일러스의 정확한 중심 위치, 유효 반경 및 3차원 오프셋을 산출하여 반경보상을 수행하기 위해 측정 전 보정은 필수적입니다."
-}
-]
-}
+
+
 }
 }
