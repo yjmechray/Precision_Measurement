@@ -105,6 +105,138 @@
 "eE": "Measuring an angled groove or slot is a distance measurement requiring the Minimum Point (최소점). Maximum point sweeping is used for round hole diameters.",
 "eK": "각진 홈은 평행면 사이의 '거리'를 측정하는 것이므로 수직인 '최소점'을 읽어야 합니다. 원형 구멍의 '지름'을 측정할 때 최대점을 측정합니다."
 }
+],
+"Maia's Pick": [
+{
+"qE": "Which is a major advantage of a granite surface plate over a cast iron surface plate?",
+"qK": "주철정반과 비교했을 때 석정반이 가지는 주요 장점은 무엇인가?",
+"o": [
+"Higher thermal expansion (더 높은 열팽창률)",
+"Zero secular aging & chips with no raised burrs (경년변화 없음 및 상처 시 돌기·요철 없음)",
+"Magnetic attraction for workpieces (공작물에 대한 자성 흡착)",
+"Easy re-scraping on site (현장에서 간편한 재스크래핑 가능)"
+],
+"a": 1,
+"eE": "Granite is naturally seasoned (virtually zero secular aging) and chips cleanly upon impact without raising plastic burrs (요철), preserving reference flatness.",
+"eK": "석정반은 자연 상태에서 이미 시즈닝되어 경년변화가 거의 없으며, 상처가 나더라도 금속처럼 돌기(요철)가 생기지 않아 평면도를 유지합니다."
+},
+{
+"qE": "Why must large precision surface plates be supported at 3 points?",
+"qK": "대형 정밀정반을 반드시 3점 지지(3-Point Support)해야 하는 이유는 무엇인가?",
+"o": [
+"To increase thermal conduction (열전도율 향상)",
+"To prevent rocking and minimize self-weight sag (흔들림 방지 및 자중에 의한 처짐 최소화)",
+"To satisfy Abbe's principle (아베의 원리 만족)",
+"To create a concave datum (오목한 기준면 형성)"
+],
+"a": 1,
+"eE": "Geometrically, 3 points uniquely define a single plane, eliminating rocking instability while supporting at optimal Airy/Bessel points minimizes self-weight bending deflection.",
+"eK": "기하학적으로 3점은 유일한 평면을 결정하므로 흔들림(덜걱거림)을 방지하고, 최적 지지점에 배치하여 자중에 의한 휨 처짐을 최소화할 수 있습니다."
+},
+{
+"qE": "Under KS B 5254 (Precision Surface Plates), what are the official precision grades and edge border exclusion zone?",
+"qK": "KS B 5254 정밀정반 규격에서 규정하는 정밀도 등급과 주변 부분의 제외나비 범위는?",
+"o": [
+"Grades 1, 2, 3 / exclude outer 50 mm (1·2·3급 / 주변 50 mm 제외)",
+"Grades 00, 0, 1 / exclude outer 1 mm (00·0·1급 / 주변 1 mm 제외)",
+"Grades 0, 1, 2 / exclude outer 2–20 mm (0·1·2급 / 주변 2~20 mm 제외)",
+"Only Grade 0 / no exclusion zone (0급 단일 / 제외 구역 없음)"
+],
+"a": 2,
+"eE": "KS B 5254 classifies precision surface plates into Grade 0 (standards lab), Grade 1 (inspection room), and Grade 2 (workshop), with a peripheral edge exclusion width of 2 to 20 mm depending on nominal size.",
+"eK": "정밀정반 규격(KS B 5254)은 용도에 따라 0급(표준실), 1급(검사실), 2급(공작실)으로 구분되며, 호칭치수에 따라 가장자리 2~20 mm를 평면도 평가에서 제외합니다."
+},
+{
+"qE": "If the main scale graduation pitch is 1.0 mm and 49 mm on the main scale is divided into 50 vernier divisions, what is the caliper's resolution?",
+"qK": "어미자 눈금 간격이 1.0 mm이고 어미자 49 mm를 아들자 50등분으로 나눈 버니어캘리퍼스의 최소눈금은?",
+"o": [
+"0.10 mm",
+"0.05 mm",
+"0.02 mm",
+"0.01 mm"
+],
+"a": 2,
+"eE": "Resolution = Main Scale Pitch (1.0 mm) ÷ Vernier Divisions (50) = 0.02 mm (each vernier division is 49/50 = 0.98 mm, giving a 0.02 mm differential).",
+"eK": "최소눈금 = 어미자 1눈금(1.0 mm) ÷ 아들자 등분 수(50) = 0.02 mm입니다. (아들자 1눈금은 0.98 mm로 어미자와 0.02 mm 차이)"
+},
+{
+"qE": "The main scale reads past 42 mm, and the 18th vernier line aligns with a main scale line (resolution: 0.02 mm). What is the measured reading?",
+"qK": "어미자 눈금이 42 mm를 지났고, 최소눈금이 0.02 mm인 아들자의 18번째 눈금이 어미자와 일치했다면 측정값은?",
+"o": [
+"42.18 mm",
+"42.36 mm",
+"42.09 mm",
+"43.36 mm"
+],
+"a": 1,
+"eE": "Total Reading = Main Scale + (Aligned Vernier Line × Resolution) = 42.00 + (18 × 0.02) = 42.36 mm.",
+"eK": "측정값 = 어미자 눈금 + (일치한 아들자 눈금 × 최소눈금) = 42.00 + (18 × 0.02) = 42.36 mm입니다."
+},
+{
+"qE": "What is a distinctive structural feature of the heavy-duty CM-type vernier caliper?",
+"qK": "대형 공작물 측정에 쓰이는 CM형 버니어캘리퍼스의 고유한 구조적 특징은?",
+"o": [
+"Has an integrated dial gauge (다이얼게이지 일체형 구조)",
+"Has upper nibs and a depth bar (상부 내측 턱과 깊이바 보유)",
+"No upper nibs; add jaw thickness for inside bore readings (상부 내측 턱 없음 / 내경 측정 시 턱 두께 가산)",
+"Max capacity is strictly 150 mm (최대 측정범위 150 mm 고정)"
+],
+"a": 2,
+"eE": "CM-type calipers omit the upper inside nibs and depth bar; internal measurements use the rounded outside faces of the lower jaws, requiring the stamped jaw thickness to be added to the scale reading.",
+"eK": "CM형은 상부 내측용 턱과 깊이바가 없으며, 하부 턱의 외측 원호면으로 내경을 측정한 뒤 턱에 각인된 두께 값을 더해 실제 내경을 구합니다."
+},
+{
+"qE": "Because a vernier caliper violates Abbe's principle (tilt error ε = hθ), where should workpieces be gripped?",
+"qK": "버니어캘리퍼스는 아베의 원리를 만족하지 못하므로(기울기 오차 ε = hθ), 공작물은 측정 턱의 어느 부위로 물려 측정해야 하는가?",
+"o": [
+"At the very tip of the jaws (측정 턱의 맨 끝부분)",
+"Deep near the jaw root (턱의 안쪽 깊은 부분)",
+"Tilted at 45° (45°로 기울인 상태)",
+"Anywhere along the jaw (턱의 어느 위치든 무관)"
+],
+"a": 1,
+"eE": "Gripping the workpiece deep near the jaw root minimizes the offset distance h from the main scale beam, directly reducing Abbe tilt error (ε = hθ).",
+"eK": "공작물을 턱의 안쪽(본체 가까운 쪽)에 깊이 물려 측정해야 어미자 축과의 오프셋 거리 h가 최소화되어 아베 오차(ε = hθ)를 줄일 수 있습니다."
+},
+{
+"qE": "When closing the outside measuring jaws of a vernier caliper and holding them up to a light source, no visible light leakage indicates a jaw gap of:",
+"qK": "버니어캘리퍼스의 외측 측정 턱을 밀착시켜 빛에 비추었을 때 빛이 새어나오지 않으면 턱 사이의 틈새는 어느 정도로 판단하는가?",
+"o": [
+"≤ 3 μm",
+"≤ 0.02 mm",
+"Exactly 0.00 mm (정확히 0.00 mm)",
+"≥ 10 μm"
+],
+"a": 0,
+"eE": "The human eye's optical extinction threshold blocks visible light through parallel gaps of approximately 3 μm (0.003 mm) or less.",
+"eK": "사람의 육안으로 빛의 투과가 차단되어 보이지 않게 되는 광학적 간극 한계는 약 3 μm(0.003 mm) 이하입니다."
+},
+{
+"qE": "When rocking the caliper jaws, what are the correct reading rules for round bores versus angled grooves?",
+"qK": "버니어캘리퍼스로 원형 구멍(내경)과 각진 홈(폭)을 측정할 때 조를 흔들어 읽어야 하는 올바른 기준점은?",
+"o": [
+"Bore = MIN, Groove = MAX (원형 구멍 = 최소점, 각진 홈 = 최대점)",
+"Bore = MAX, Groove = MIN (원형 구멍 = 최대점, 각진 홈 = 최소점)",
+"Both = MAX (둘 다 최대점)",
+"Both = MIN (둘 다 최소점)"
+],
+"a": 1,
+"eE": "Round internal bores measure true diameter across the circle center → read the MAX point (최대점). Angled grooves measure perpendicular distance between parallel walls → read the MIN point (최소점).",
+"eK": "원형 구멍은 원의 중심을 지나는 지름을 구하므로 최대점(MAX)을 읽고, 각진 홈은 평행면 사이의 수직 거리를 구하므로 최소점(MIN)을 읽어야 합니다."
+},
+{
+"qE": "When computing the unbiased sample standard deviation (s) from n repeated measurement trials, what is the denominator inside the square root?",
+"qK": "n회의 반복 측정 데이터로부터 불편 표본표준편차(s)를 계산할 때, 제곱근(√) 안의 분모에 들어가는 값은?",
+"o": [
+"n",
+"n - 1",
+"n + 1",
+"2n"
+],
+"a": 1,
+"eE": "Under KS Q 5002 (Statistical Interpretation of Data), the sample standard deviation divides the sum of squared deviations by degrees of freedom (n - 1) to remain statistically unbiased.",
+"eK": "데이터의 통계적 기술 규격(KS Q 5002)에 따라 표본표준편차(s)는 편차 제곱합을 자유도(n - 1)로 나누어 불편추정량으로 산출합니다."
+}
 ]
 },
 "Week 10": {
