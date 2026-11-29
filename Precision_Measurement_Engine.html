@@ -47,6 +47,17 @@
             border-radius: 9999px;
             background: linear-gradient(90deg, #4f46e5, #3b82f6);
         }
+        #pmq-widget .lesson-btn.maia-tab {
+            color: #6d28d9;
+            font-weight: 600;
+        }
+        #pmq-widget .lesson-btn.maia-tab.active {
+            color: #5b21b6;
+            font-weight: 700;
+        }
+        #pmq-widget .lesson-btn.maia-tab.active::after {
+            background: linear-gradient(90deg, #7c3aed, #ec4899);
+        }
 
         #pmq-widget .mode-pill {
             transition: all 0.18s ease;
@@ -365,13 +376,13 @@
             const esc = (str) => String(str ?? "")
                 .replace(/&/g, "&amp;")
                 .replace(/</g, "&lt;")
-                .replace(/>/g, "&gt;")
-                .replace(/"/g, "&quot;");
-
-            // Numeric-aware sorting so "Week 9" stays ahead of "Week 10"
+            // Numeric-aware sorting so "Week 9" stays ahead of "Week 10",
+            // and unnumbered bonus tabs like "Maia's Pick" always sort after numbered lessons
             const numSort = (a, b) => {
-                const na = parseInt((a.match(/\d+/) || [0])[0], 10);
-                const nb = parseInt((b.match(/\d+/) || [0])[0], 10);
+                const ma = a.match(/\d+/);
+                const mb = b.match(/\d+/);
+                const na = ma ? parseInt(ma[0], 10) : Number.MAX_SAFE_INTEGER;
+                const nb = mb ? parseInt(mb[0], 10) : Number.MAX_SAFE_INTEGER;
                 return na !== nb ? na - nb : a.localeCompare(b);
             };
 
@@ -499,10 +510,13 @@
 
                 if (data[curWeek]) {
                     Object.keys(data[curWeek]).sort(numSort).forEach((lesson) => {
+                        const isMaia = /maia/i.test(lesson);
                         const btn = document.createElement("button");
                         btn.type = "button";
-                        btn.textContent = lesson;
-                        btn.className = `lesson-btn whitespace-nowrap px-2 py-2.5 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-800 ${lesson === curLesson ? "active" : ""}`;
+                        btn.innerHTML = isMaia
+                            ? `<span class="inline-flex items-center gap-1"><span class="text-violet-500" aria-hidden="true">✦</span><span>${esc(lesson)}</span></span>`
+                            : esc(lesson);
+                        btn.className = `lesson-btn whitespace-nowrap px-2 py-2.5 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-800 ${isMaia ? "maia-tab" : ""} ${lesson === curLesson ? "active" : ""}`;
                         btn.onclick = () => {
                             curLesson = lesson;
                             renderNav();
@@ -642,9 +656,10 @@
                 const nextSecBtn = $("pmq-next-sec-btn");
 
                 if (nextLessonIdx < lessons.length) {
-                    nextSecBtn.textContent = "Next Lesson";
+                    const nextLessonName = lessons[nextLessonIdx];
+                    nextSecBtn.textContent = /maia/i.test(nextLessonName) ? `Try ${nextLessonName} ✦` : "Next Lesson";
                     nextSecBtn.onclick = () => {
-                        curLesson = lessons[nextLessonIdx];
+                        curLesson = nextLessonName;
                         renderNav();
                         loadQuiz();
                     };
